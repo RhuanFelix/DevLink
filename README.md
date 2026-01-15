@@ -8,6 +8,10 @@ Este projeto foi realizado acompanhando as aulas do módulo **ReactJS - Projeto 
 - Tailwind CSS
 - Firebase
 
+## Adicionando o react router dom
+
+- No terminal, digite o comando: ```npm install react-router-dom```.
+
 ## Adicionando o Tailwind CSS no projeto
 
 - No terminal, digite o seguinte comando: ```npm install tailwindcss @tailwindcss/vite```.
