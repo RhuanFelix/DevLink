@@ -10,7 +10,7 @@ Este projeto foi realizado acompanhando as aulas do módulo **ReactJS - Projeto 
 
 ## Adicionando o react router dom
 
-- No terminal, digite o comando: ```npm install react-router-dom```.
+- No terminal, digite o comando: ```npm install react-router-dom```
 
 ## Adicionando o Tailwind CSS no projeto
 
